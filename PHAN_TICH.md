@@ -28,17 +28,17 @@ Giả sử trước khi gọi hàm, biến prices trỏ tới List A ([259000, 9
 
 - Sau apply_discount_in_place(prices, 15) (có 1 list trong bộ nhớ):
 
-    prices ──► [ 220000, 84000, 1266000, 1000 ]  (List A bị ghi đè trực tiếp tại chỗ)
+    prices -> [ 220000, 84000, 1266000, 1000 ]  (List A bị ghi đè trực tiếp tại chỗ)
 
 - Sau preview = discounted_copy(prices, 15) (có 2 list độc lập trong bộ nhớ):
 
-    prices  ──► [ 259000, 99000, 1490000, 1500 ]  (List A giữ nguyên)
-    preview ──► [ 220000, 84000, 1266000, 1000 ]  (List B mới được cấp phát)
+    prices  -> [ 259000, 99000, 1490000, 1500 ]  (List A giữ nguyên)
+    preview -> [ 220000, 84000, 1266000, 1000 ]  (List B mới được cấp phát)
 
 - Sau total = total_after_discount(prices, 15) (chỉ có 1 list trong bộ nhớ, không tạo list trung gian):
 
-    prices ──► [ 259000, 99000, 1490000, 1500 ]  (List A giữ nguyên)
-    total  ──► 1571000                           (giá trị int)
+    prices -> [ 259000, 99000, 1490000, 1500 ]  (List A giữ nguyên)
+    total  -> 1571000                           (giá trị int)
 
 ## 4. Độ phức tạp
 
